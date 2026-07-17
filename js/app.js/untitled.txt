@@ -1,0 +1,15 @@
+console.log("Tradiowex website loaded");
+
+
+const button = document.querySelector("button");
+
+
+if(button){
+
+button.addEventListener("click", function(){
+
+alert("Welcome to Tradiowex");
+
+});
+
+}
